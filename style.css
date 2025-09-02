@@ -1,0 +1,357 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Mozilla+Headline:wght@200..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Mozilla+Headline:wght@200..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background-color: #1F242D;
+}
+
+.nav .container {
+  padding: 50px 150px;
+}
+.nav .container .wrapper {
+  max-width: 1220px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.nav .container .wrapper h2 {
+  color: white;
+}
+.nav .container .wrapper ul {
+  display: flex;
+  gap: 50px;
+  list-style: none;
+  transition: 0, 3;
+}
+.nav .container .wrapper ul a {
+  text-decoration: none;
+  color: white;
+}
+.nav .container .wrapper ul a:hover {
+  color: #00EEFF;
+}
+
+.img .container-img {
+  padding: 30px 150px;
+}
+.img .container-img .wrapper-img {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.img .container-img .wrapper-img .rasmchalar {
+  display: flex;
+  margin-top: 30px;
+  gap: 17px;
+}
+.img .container-img .wrapper-img .men {
+  color: white;
+}
+.img .container-img .wrapper-img .men p {
+  font-size: 16px;
+  margin-top: 20px;
+}
+.img .container-img .wrapper-img .men #harf1 {
+  font-size: 56px;
+}
+.img .container-img .wrapper-img .men h1 {
+  font-size: 32px;
+}
+.img .container-img .wrapper-img .men span {
+  font-size: 32px;
+  color: #00EEFF;
+}
+.img .container-img .wrapper-img .men button {
+  margin-top: 30px;
+  width: 177px;
+  height: 45px;
+  opacity: 1;
+  top: 636.89px;
+  left: 129.59px;
+  border-radius: 40px;
+  border: none;
+  background-color: #00EEFF;
+  box-shadow: 0px 0px 10px 0px #00EEFF;
+  font-size: 14.1px;
+  color: #323946;
+  font-family: "Inter", sans-serif;
+  transition: 0, 5;
+}
+.img .container-img .wrapper-img .men button:hover {
+  color: #00EEFF;
+  background-color: rgba(25, 8, 8, 0.379);
+  box-shadow: none;
+}
+
+.malumotlar {
+  padding: 20px 150px;
+}
+.malumotlar .container-m {
+  max-width: 1220px;
+}
+.malumotlar .container-m .wrapper-m {
+  text-align: center;
+}
+.malumotlar .container-m .wrapper-m #soz2 {
+  font-size: 45px;
+  color: white;
+  margin-top: 80px;
+}
+.malumotlar .container-m .wrapper-m #soz2 span {
+  color: #00EEFF;
+}
+.malumotlar .container-m .wrapper-m .ota {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 1220px;
+  height: 749px;
+  top: 862px;
+  opacity: 1;
+}
+.malumotlar .container-m .wrapper-m .ota .bola1 {
+  margin-bottom: 90px;
+  width: 380px;
+  height: 369px;
+  top: 143px;
+  left: 129.59px;
+  opacity: 1;
+  border-radius: 20px;
+  border-width: 2px;
+  background-color: #323946;
+  color: white;
+  padding: 30px;
+}
+.malumotlar .container-m .wrapper-m .ota .bola1 p {
+  margin-top: 25px;
+}
+.malumotlar .container-m .wrapper-m .ota .bola1 button {
+  width: 151px;
+  height: 45px;
+  top: 282px;
+  left: 114.41px;
+  border: none;
+  opacity: 1;
+  border-radius: 40px;
+  background-color: #00EEFF;
+  color: #323946;
+  box-shadow: 0px 0px 10px 0px #00EEFF;
+  transition: 0, 5;
+  margin-top: 30px;
+}
+.malumotlar .container-m .wrapper-m .ota .bola1 button:hover {
+  color: white;
+  background-color: black;
+  box-shadow: 0 0 10px 0 black;
+}
+.malumotlar .container-m .wrapper-m .ota .bola2 {
+  margin-bottom: 90px;
+  width: 380px;
+  height: 369px;
+  top: 143px;
+  left: 129.59px;
+  opacity: 1;
+  border-radius: 20px;
+  border-width: 2px;
+  background-color: #323946;
+  color: white;
+  padding: 30px;
+}
+.malumotlar .container-m .wrapper-m .ota .bola2 p {
+  margin-top: 25px;
+}
+.malumotlar .container-m .wrapper-m .ota .bola2 button {
+  width: 151px;
+  height: 45px;
+  top: 282px;
+  left: 114.41px;
+  border: none;
+  opacity: 1;
+  border-radius: 40px;
+  background-color: #00EEFF;
+  color: #323946;
+  box-shadow: 0px 0px 10px 0px #00EEFF;
+  transition: 0, 5;
+  margin-top: 30px;
+}
+.malumotlar .container-m .wrapper-m .ota .bola2 button:hover {
+  color: white;
+  background-color: black;
+  box-shadow: 0 0 10px 0 black;
+}
+.malumotlar .container-m .wrapper-m .ota .bola3 {
+  margin-bottom: 90px;
+  width: 380px;
+  height: 369px;
+  top: 143px;
+  left: 129.59px;
+  opacity: 1;
+  border-radius: 20px;
+  border-width: 2px;
+  background-color: #323946;
+  color: white;
+  padding: 30px;
+}
+.malumotlar .container-m .wrapper-m .ota .bola3 p {
+  margin-top: 25px;
+}
+.malumotlar .container-m .wrapper-m .ota .bola3 button {
+  width: 151px;
+  height: 45px;
+  top: 282px;
+  left: 114.41px;
+  border: none;
+  opacity: 1;
+  border-radius: 40px;
+  background-color: #00EEFF;
+  color: #323946;
+  box-shadow: 0px 0px 10px 0px #00EEFF;
+  transition: 0, 5;
+  margin-top: 30px;
+}
+.malumotlar .container-m .wrapper-m .ota .bola3 button:hover {
+  color: white;
+  background-color: black;
+  box-shadow: 0 0 10px 0 black;
+}
+
+.qilingan-ishlar {
+  background-color: #323946;
+  padding: 100px 150px;
+}
+.qilingan-ishlar .container-qi {
+  max-width: 1220px;
+  height: 700px;
+}
+.qilingan-ishlar .container-qi .wrapper-qi {
+  text-align: center;
+}
+.qilingan-ishlar .container-qi .wrapper-qi #soz3 {
+  font-size: 45px;
+  color: white;
+}
+.qilingan-ishlar .container-qi .wrapper-qi #soz3 span {
+  color: #00EEFF;
+}
+.qilingan-ishlar .container-qi .wrapper-qi .img-qi {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 40px;
+}
+.qilingan-ishlar .container-qi .wrapper-qi .img-qi .box1 {
+  width: 377px;
+  height: 252px;
+  border: none;
+  opacity: 1;
+  top: 208px;
+  left: 531.53px;
+  border-radius: 25px;
+  box-shadow: 0px 0px 10px 0px #1F242D;
+}
+.qilingan-ishlar .container-qi .wrapper-qi .img-qi .box1 img {
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+}
+
+.password {
+  padding: 100px 350px;
+}
+.password .container-p {
+  max-width: 1220px;
+}
+.password .container-p .wrapper-p {
+  text-align: center;
+}
+.password .container-p .wrapper-p #soz4 {
+  color: white;
+  font-size: 45px;
+  margin-bottom: 40px;
+}
+.password .container-p .wrapper-p #soz4 span {
+  color: #00EEFF;
+}
+.password .container-p .wrapper-p form {
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.password .container-p .wrapper-p form .birxl {
+  width: 340px;
+  height: 55px;
+  top: 7px;
+  border: none;
+  opacity: 1;
+  border-radius: 8px;
+  background-color: #323946;
+  padding: 0 0 0 10px;
+  color: white;
+}
+.password .container-p .wrapper-p form .birxl1 {
+  width: 700px;
+  height: 280px;
+  top: 145px;
+  border: none;
+  opacity: 1;
+  border-radius: 8px;
+  background-color: #323946;
+  padding: 0 0 0 10px;
+  color: white;
+}
+.password .container-p .wrapper-p form button {
+  width: 186px;
+  height: 45px;
+  top: 457px;
+  left: 256.94px;
+  border: none;
+  opacity: 1;
+  border-radius: 40px;
+  background-color: #00EEFF;
+  box-shadow: 0px 0px 10px 0px #00EEFF;
+  transition: 0, 5;
+  margin-top: 35px;
+}
+.password .container-p .wrapper-p form button:hover {
+  color: white;
+  background-color: black;
+  box-shadow: 0 0 10px 0 black;
+}
+
+.futter {
+  background-color: #323946;
+  padding: 20px 150px;
+}
+.futter .container-ft {
+  max-width: 1220px;
+}
+.futter .container-ft .wrapper-ft {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+}
+.futter .container-ft .wrapper-ft p {
+  font-size: 16px;
+  color: white;
+}
+.futter .container-ft .wrapper-ft button {
+  width: 40px;
+  height: 40px;
+  top: 20px;
+  left: 1270.41px;
+  border: none;
+  opacity: 1;
+  border-radius: 8px;
+  background-color: #00EEFF;
+}/*# sourceMappingURL=style.css.map */
